@@ -20,7 +20,7 @@
 
 Ветка А-0:
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/%D0%900.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/%D0%9000.png)
 
 Ветка А0:
 
