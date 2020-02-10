@@ -25,4 +25,3 @@
 Ветка А0:
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/%D0%90.png)
-\
