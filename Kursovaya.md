@@ -28,6 +28,8 @@
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A1_.png)
 
+# Определение основных средств автоматизации
+
 Декомпозиция А2 в DFD:
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A2_.png)
