@@ -18,8 +18,8 @@
 
 Ветка А-0:
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/%D0%9000.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A00_.png)
 
 Ветка А0:
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/%D0%900.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A0_.png)
