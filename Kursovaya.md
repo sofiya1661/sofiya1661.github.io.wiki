@@ -27,3 +27,7 @@
 Декомпозиция А1 в IDEF0:
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A1_.png)
+
+Декомпозиция А2 в IDEF0:
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A2_.png)
