@@ -28,6 +28,10 @@
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A1_.png)
 
+Декомпозиция А4 в IDEF0:
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A4_.png)
+
 # Определение основных средств автоматизации
 
 Определение конфигурации технических средств: рабочая станция под управлением MS Windows, MS Azure.
