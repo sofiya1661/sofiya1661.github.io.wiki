@@ -72,12 +72,12 @@
 
 **Определение числа и сложности функциональных точек для модулей и хранилищ**
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/Calc1.png)
 
 **Расчет сложности разработки методом FPA/IFPUG.**
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/Calc2.png)
 
 **Расчет трудозатрат на разработку «с нуля» методом COCOMO II.**
 
-![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/Calc3.png)
