@@ -59,3 +59,25 @@
 **ERD-диаграмма модулей**
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML3.png)
+
+# Определение числовых показателей для цели потенциального проекта автоматизации
+
+Без системы: сложнааа
+
+С системой: простааа
+
+Вывод: лучше с системой
+
+# Определение числовых показателей для трудозатрат на разработку программных средств
+
+**Определение числа и сложности функциональных точек для модулей и хранилищ**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
+
+**Расчет сложности разработки методом FPA/IFPUG.**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
+
+**Расчет трудозатрат на разработку «с нуля» методом COCOMO II.**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML.png)
