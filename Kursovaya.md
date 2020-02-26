@@ -47,3 +47,15 @@
 Декомпозиция А3 в DFD:
 
 ![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/A3_.png)
+
+**ERD-диаграмма потоков**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML1.png)
+
+**ERD-диаграмма ролей**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML2.png)
+
+**ERD-диаграмма модулей**
+
+![none](https://github.com/sofiya1661/sofiya1661.github.io/blob/master/UML3.png)
